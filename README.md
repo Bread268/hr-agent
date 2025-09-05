@@ -31,3 +31,7 @@ OPENROUTER_API_KEY="...."
 mvn clean compile 
 mvn exec:java
 ```
+## 🚀 Alur Kerja
+
+### Flowchart
+![flowchart](hr-agent_flowchart.drawio.png)

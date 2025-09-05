@@ -1,0 +1,32 @@
+# === Java build ===
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+
+# === Maven build directory ===
+target/
+
+# === Logs & temp ===
+*.log
+*.out
+*.tmp
+
+# === IDE files ===
+# IntelliJ IDEA
+.idea/
+*.iws
+*.ipr
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# === Environment / secrets ===
+.env
+
